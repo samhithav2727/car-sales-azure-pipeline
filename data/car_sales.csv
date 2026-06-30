@@ -1,0 +1,11 @@
+sale_id,sale_date,car_id,car_make,car_model,car_year,color,price,quantity,customer_id,customer_name,customer_gender,customer_age,dealer_id,dealer_name,dealer_region
+1,2024-01-01,101,Toyota,Camry,2022,Red,25000,1,501,John Smith,Male,35,201,AutoNation,North
+2,2024-01-02,102,Honda,Civic,2023,Blue,22000,1,502,Jane Doe,Female,28,202,CarMax,South
+3,2024-01-03,103,Ford,Mustang,2022,Black,35000,1,503,Bob Johnson,Male,45,201,AutoNation,North
+4,2024-01-04,104,BMW,X5,2023,White,55000,1,504,Sarah Williams,Female,32,203,DriveTime,East
+5,2024-01-05,105,Toyota,RAV4,2022,Silver,30000,1,505,Mike Brown,Male,41,202,CarMax,South
+6,2024-01-06,106,Honda,CR-V,2023,Red,28000,1,506,Emily Davis,Female,29,204,AutoWorld,West
+7,2024-01-07,107,Ford,F-150,2022,Blue,42000,1,507,Chris Wilson,Male,38,203,DriveTime,East
+8,2024-01-08,108,BMW,3Series,2023,Black,45000,1,508,Amanda Taylor,Female,33,201,AutoNation,North
+9,2024-01-09,109,Toyota,Corolla,2022,White,20000,1,509,David Martinez,Male,27,204,AutoWorld,West
+10,2024-01-10,110,Honda,Pilot,2023,Silver,38000,1,510,Jessica Anderson,Female,36,202,CarMax,South
